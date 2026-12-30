@@ -1,0 +1,37 @@
+# This is the calculator release tree. Keep new paths private by default.
+# Opt in to files needed to rebuild the program, even under a known folder.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/THIRD_PARTY_NOTICES.txt
+!/build.sh
+!/assets/
+!/assets/luma.png
+!/cas3/
+!/cas3/CMakeLists.txt
+!/cas3/g1a-limit.txt
+!/cas3/pool620.py
+!/tools/
+!/tools/env.sh
+!/src/
+!/src/*.c
+!/src/*.h
+!/src/advanced/
+!/src/advanced/*.c
+!/src/advanced/*.h
+!/src/graph/
+!/src/graph/*.c
+!/src/graph/*.h
+!/src/ui/
+!/src/ui/*.c
+!/src/ui/*.h
+
+# Also exclude machine-specific overrides in the source directories.
+.*
+!.gitignore
+!.gitattributes
+*.local.*
+*.private.*
+secrets.*
+credentials.*
