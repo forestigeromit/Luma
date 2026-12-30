@@ -1,13 +1,18 @@
 # This is the calculator release tree. Keep new paths private by default.
-# Opt in to files needed to rebuild the program, even under a known folder.
+# Allow only source, build inputs and the public project documentation.
 *
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
 !/THIRD_PARTY_NOTICES.txt
 !/build.sh
 !/assets/
 !/assets/luma.png
+!/assets/luma-logo.png
+!/assets/derivative.png
+!/assets/intersection.png
+!/assets/torus.png
 !/cas3/
 !/cas3/CMakeLists.txt
 !/cas3/g1a-limit.txt
